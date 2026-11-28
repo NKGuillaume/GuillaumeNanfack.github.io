@@ -87,6 +87,23 @@
 
       <article class="project">
         <header>
+          <h3>wordToMind</h3>
+          <p class="meta">Daily timed word game · Vanilla JS, Vite, Supabase (PostgreSQL), Vercel</p>
+          <a class="go" href="https://wordtomind.vercel.app">Play it <svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg><span class="sr"> (opens wordToMind)</span></a>
+        </header>
+        <div class="body">
+          <p>A daily word race. Each of five rounds shows a first and a last letter, and any real word that fits stops the clock. The lowest total time wins.</p>
+          <ul>
+            <li>Build script filters a <strong>172,000-word</strong> dictionary down to <strong>211</strong> letter pairs with at least 15 common answers each, then schedules <strong>730 days</strong> of rounds that get harder from round 1 to 5.</li>
+            <li>Anonymous daily top-10 on Supabase: insert-only row-level security, one score per device per day, and impossible times rejected by the database itself.</li>
+            <li>Answer lists ship as hashes so they can't be read from the network tab, and a reload never resets a running clock. <strong>18 automated tests</strong> (Vitest).</li>
+          </ul>
+          <div class="embed" data-src="https://wordtomind.vercel.app/" data-title="wordToMind, today's race"><button class="ghost" type="button">Try it here</button></div>
+        </div>
+      </article>
+
+      <article class="project">
+        <header>
           <h3>Application Tracker</h3>
           <p class="meta">Full-stack · Python, FastAPI, React, TypeScript, Supabase (PostgreSQL)</p>
           <a class="go" href="https://app-tracker-sepia.vercel.app">Open it <svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg><span class="sr"> (opens Application Tracker)</span></a>
