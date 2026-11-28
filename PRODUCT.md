@@ -20,7 +20,7 @@ He ships real products that real people play and use: daily word games with veri
 
 ## Capabilities and Constraints
 - Contact: email nanfackguillaumekengni@gmail.com, LinkedIn, GitHub (NKGuillaume), and a downloadable resume PDF. The phone number and city are NOT shown on the page.
-- Live links: lereplacey.vercel.app (formerly Rungle; rungle.vercel.app redirects there), meaningladder.github.io, app-tracker-sepia.vercel.app. The Study Scheduler and LeReplacey repos are private, so their cards have no code links.
+- Live links: pasapas.vercel.app (formerly Rungle, then LeReplacey), wordtomind.vercel.app, meaningladder.github.io, app-tracker-sepia.vercel.app. The Study Scheduler, pasApas and wordToMind repos are private, so their cards have no code links.
 
 ## Evidence on Hand
 - The resume text (pasted 2026-11-19) and resume.pdf. These are the only source of facts. Never invent metrics, testimonials, or employers.
