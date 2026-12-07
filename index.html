@@ -104,6 +104,54 @@
 
       <article class="project">
         <header>
+          <h3>Floodlight</h3>
+          <p class="meta">Daily party game · Vanilla JS, Vite, Supabase (PostgreSQL, Realtime), Vercel</p>
+          <a class="go" href="https://floodlight-trivia.vercel.app">Play it <svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg><span class="sr"> (opens Floodlight)</span></a>
+        </header>
+        <div class="body">
+          <p>The hot seat, as a daily game. Fifty obvious questions (“What colour is the sky?”) on a shrinking clock, and you must answer <em>wrong</em> with something of the same kind. Three right answers and you're out.</p>
+          <ul>
+            <li>Every answer is judged on the server by PostgreSQL functions, so the answer list never reaches the browser and scores can't be faked from the console.</li>
+            <li>A 2–4 player duel mode over Supabase Realtime, with questions drawn only from finished days so there are no spoilers.</li>
+            <li>Stadium “floodlight” clock and sound built with the Web Audio API. <strong>23 automated tests</strong> (Vitest) plus SQL tests for the server rules.</li>
+          </ul>
+          <div class="embed" data-src="https://floodlight-trivia.vercel.app/" data-title="Floodlight, today's hot seat"><button class="ghost" type="button">Try it here</button></div>
+        </div>
+      </article>
+
+      <article class="project">
+        <header>
+          <h3>nichemaxxing</h3>
+          <p class="meta">Daily word game · Vanilla JS, Vite, three.js, Supabase, Vercel</p>
+          <a class="go" href="https://nichemaxxing-omega.vercel.app">Play it <svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg><span class="sr"> (opens nichemaxxing)</span></a>
+        </header>
+        <div class="body">
+          <p>A sister game to wordToMind where rarity beats speed. Each round gives a letter pattern, and the rarer the word you find, the more carats it is worth.</p>
+          <ul>
+            <li>Rarity comes from wordfreq frequency data, plus a word bank of about <strong>927,000</strong> words extracted from Wiktionary. Inflected forms are scored from their base word.</li>
+            <li>“Did you mean” suggestions for words up to two typos away, and a 2–4 player duel mode over Supabase Realtime.</li>
+            <li>Jeweller's-bench design with 3D gems in three.js. <strong>84 automated tests</strong> (Vitest).</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project">
+        <header>
+          <h3>Awaken</h3>
+          <p class="meta">Fitness quest web app · Next.js, TypeScript, React Three Fiber, Playwright</p>
+        </header>
+        <div class="body">
+          <p>A daily workout as a game. A holographic “System window” sets a quest, then tracks your rank, XP and six stats as you clear it.</p>
+          <ul>
+            <li>A rules engine scales each quest, with safety caps: at most 10% more volume a week, and no single run more than 10% past your longest in 30 days.</li>
+            <li>Works offline as an installable app, with all data kept on the device. Streak shields, a reward cache and a calendar reminder file.</li>
+            <li><strong>108 unit tests</strong> (Vitest) and <strong>64 browser tests</strong> (Playwright, desktop and mobile).</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project">
+        <header>
           <h3>Application Tracker</h3>
           <p class="meta">Full-stack · Python, FastAPI, React, TypeScript, Supabase (PostgreSQL)</p>
           <a class="go" href="https://app-tracker-sepia.vercel.app">Open it <svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg><span class="sr"> (opens Application Tracker)</span></a>
