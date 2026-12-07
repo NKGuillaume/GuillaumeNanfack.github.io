@@ -31,3 +31,16 @@ document.querySelectorAll('.embed button').forEach((b) => b.addEventListener('cl
   box.replaceChildren(f);
   f.focus();
 }));
+
+// Live "games played" total from the games' shared Supabase project. games_played() returns counts only.
+// The publishable key is public by design (it ships in every game). On any failure the line stays hidden.
+fetch('https://htisshxirykpxfuybgbk.supabase.co/rest/v1/rpc/games_played', {
+  method: 'POST',
+  headers: { apikey: 'sb_publishable_6V73-3yDjYRe_wlyGgCh5A_w3bl_REm', 'Content-Type': 'application/json' },
+  body: '{}',
+}).then((r) => (r.ok ? r.json() : null)).then((counts) => {
+  const total = counts && Object.values(counts).reduce((a, b) => a + b, 0);
+  if (!total) return;
+  document.getElementById('played-n').textContent = total.toLocaleString();
+  document.getElementById('played').hidden = false;
+}).catch(() => {});

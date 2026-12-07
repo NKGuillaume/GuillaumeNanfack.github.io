@@ -210,3 +210,6 @@ h3 { font-size: 1.5rem; letter-spacing: -0.01em; }
   /* games need the full phone width; break out of the side gutter */
   .embed iframe { width: calc(100% + 2 * var(--gutter)); max-width: none; margin-inline: calc(-1 * var(--gutter)); border-radius: 0; border-inline: 0; }
 }
+
+.played { margin: calc(-1 * clamp(1.25rem, 2.5vw, 2rem)) 0 clamp(2rem, 4vw, 3rem); color: var(--muted); font-size: 1.05rem; }
+.played strong { color: var(--accent); font-variant-numeric: tabular-nums; }
