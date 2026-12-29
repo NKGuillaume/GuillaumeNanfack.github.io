@@ -8,10 +8,16 @@
   <meta name="color-scheme" content="light dark">
   <meta property="og:title" content="Guillaume Nanfack Kengni">
   <meta property="og:description" content="CS at the University of Maryland. I build games and AI tools that people actually use.">
+  <meta property="og:type" content="website">
+  <!-- Link previews need full addresses; change these three if the site ever moves. -->
+  <meta property="og:url" content="https://nkguillaume.github.io/GuillaumeNanfack.github.io/">
+  <meta property="og:image" content="https://nkguillaume.github.io/GuillaumeNanfack.github.io/og.png">
+  <link rel="canonical" href="https://nkguillaume.github.io/GuillaumeNanfack.github.io/">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Guillaume Nanfack Kengni. Computer Science at the University of Maryland. Games and AI tools.">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..800&family=Public+Sans:wght@400..600&display=swap">
   <link rel="stylesheet" href="styles.css">
   <script src="main.js" defer></script>
 </head>
@@ -19,7 +25,7 @@
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="top">
-    <a class="mark" href="#top" aria-label="Guillaume Nanfack Kengni, back to top">GNK</a>
+    <a class="mark" href="#top" aria-label="GNK, back to top">GNK</a>
     <nav aria-label="Sections">
       <ul>
         <li><a href="#projects">Projects</a></li>
@@ -35,17 +41,17 @@
       <h1 id="name">Guillaume<br>Nanfack Kengni</h1>
       <p class="lede">Computer Science at the University of Maryland, open to software engineering internships. I build games and AI tools that people actually use, and every puzzle and model output is checked before it reaches them.</p>
 
-      <figure class="ladder" aria-label="Word ladder: code, lode, love, live">
-        <div class="tiles" aria-hidden="true"><span>c</span><span>o</span><span>d</span><span>e</span></div>
-        <figcaption><ol class="route" aria-hidden="true"><li>code</li><li>lode</li><li>love</li><li>live</li></ol><span class="hint">One letter at a time, from code to live.</span></figcaption>
-      </figure>
-
       <ul class="actions">
-        <li><a class="btn" href="resume.pdf" download>Download resume <span class="sub">PDF</span></a></li>
+        <li><a class="btn" href="resume.pdf" download="Guillaume-Nanfack-Kengni-Resume.pdf">Download resume <span class="sub">PDF</span></a></li>
         <li><a href="https://github.com/NKGuillaume" rel="me">GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/guillaume-nanfack-64382832a" rel="me">LinkedIn</a></li>
         <li><a href="mailto:nanfackguillaumekengni@gmail.com">Email</a></li>
       </ul>
+
+      <figure class="ladder" aria-label="Word ladder: code, lode, love, live">
+        <div class="tiles" aria-hidden="true"><span>c</span><span>o</span><span>d</span><span>e</span></div>
+        <figcaption><ol class="route" aria-hidden="true"><li>code</li><li>lode</li><li>love</li><li>live</li></ol><span class="hint">One letter at a time, from code to live.</span></figcaption>
+      </figure>
     </section>
 
     <section id="projects" aria-labelledby="projects-h">
@@ -65,7 +71,7 @@
             <li>Split-flap “departure board” UI in vanilla JavaScript with accessible animations and <strong>40 automated tests</strong>.</li>
             <li>Set up Search Console, a sitemap, and structured data so players can find it.</li>
           </ul>
-          <div class="embed" data-src="https://pasapas.vercel.app/" data-title="pasApas, today's puzzle"><button class="ghost" type="button">Try it here</button></div>
+          <div class="embed" data-src="https://pasapas.vercel.app/" data-title="pasApas, today's puzzle"><button class="ghost" type="button">Try it on this page</button></div>
         </div>
       </article>
 
@@ -82,7 +88,7 @@
             <li>Weekday difficulty tuned from graph metrics (par length, route counts). Hints use reverse Dijkstra along natural routes.</li>
             <li><strong>210+ automated tests</strong> (pytest, Node) in CI. A parse check on every browser script was added after a production outage.</li>
           </ul>
-          <div class="embed" data-src="https://meaningladder.github.io/" data-title="Meaning Ladder, today's puzzle"><button class="ghost" type="button">Try it here</button></div>
+          <div class="embed" data-src="https://meaningladder.github.io/" data-title="Meaning Ladder, today's puzzle"><button class="ghost" type="button">Try it on this page</button></div>
         </div>
       </article>
 
@@ -99,7 +105,6 @@
             <li>Anonymous daily top-10 on Supabase: insert-only row-level security, one score per device per day, and impossible times rejected by the database itself.</li>
             <li>Answer lists ship as hashes so they can't be read from the network tab, and a reload never resets a running clock. <strong>18 automated tests</strong> (Vitest).</li>
           </ul>
-          <div class="embed" data-src="https://wordtomind.vercel.app/" data-title="wordToMind, today's race"><button class="ghost" type="button">Try it here</button></div>
         </div>
       </article>
 
@@ -116,7 +121,7 @@
             <li>A 2–4 player duel mode over Supabase Realtime, with questions drawn only from finished days so there are no spoilers.</li>
             <li>Stadium “floodlight” clock and sound built with the Web Audio API. <strong>23 automated tests</strong> (Vitest) plus SQL tests for the server rules.</li>
           </ul>
-          <div class="embed" data-src="https://floodlight-trivia.vercel.app/" data-title="Floodlight, today's hot seat"><button class="ghost" type="button">Try it here</button></div>
+          <div class="embed" data-src="https://floodlight-trivia.vercel.app/" data-title="Floodlight, today's hot seat"><button class="ghost" type="button">Try it on this page</button></div>
         </div>
       </article>
 
@@ -149,7 +154,7 @@
             <li>Works offline as an installable app, with all data kept on the device. Streak shields, a reward cache and a calendar reminder file.</li>
             <li><strong>108 unit tests</strong> (Vitest) and <strong>64 browser tests</strong> (Playwright, desktop and mobile).</li>
           </ul>
-          <div class="embed" data-src="https://awaken-fawn.vercel.app/" data-title="Awaken, today's quest"><button class="ghost" type="button">Try it here</button></div>
+          <div class="embed" data-src="https://awaken-fawn.vercel.app/" data-title="Awaken, today's quest"><button class="ghost" type="button">Try it on this page</button></div>
         </div>
       </article>
 
