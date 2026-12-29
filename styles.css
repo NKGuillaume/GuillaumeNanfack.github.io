@@ -203,16 +203,19 @@ h3 { font-size: 1.5rem; letter-spacing: -0.01em; }
 }
 .ghost:hover { background: var(--ink); color: var(--paper); }
 .ghost:active { transform: scale(0.97); }
+.embed-bar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; max-width: 440px; margin-bottom: 0.75rem; }
+.embed-bar p { font-size: 0.95rem; color: var(--muted); }
 .embed iframe {
-  display: block; width: 100%; max-width: 440px; height: min(720px, 80vh);
+  display: block; width: 100%; max-width: 440px; height: min(720px, 75vh); height: min(720px, 75svh);
   border: 1px solid var(--rule); border-radius: 12px; background: var(--paper-2);
   animation: arrive 0.3s var(--ease);
 }
 @keyframes arrive { from { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .ghost:active { transform: none; } }
 @media (max-width: 760px) {
-  /* games need the full phone width; break out of the side gutter */
-  .embed iframe { width: calc(100% + 2 * var(--gutter)); max-width: none; margin-inline: calc(-1 * var(--gutter)); border-radius: 0; border-inline: 0; }
+  /* games need the full phone width; break out of the side gutter, but leave page above and below to scroll by */
+  .embed-bar { max-width: none; }
+  .embed iframe { height: 70vh; height: 70svh; width: calc(100% + 2 * var(--gutter)); max-width: none; margin-inline: calc(-1 * var(--gutter)); border-radius: 0; border-inline: 0; }
 }
 
 .played { margin: calc(-1 * clamp(1.25rem, 2.5vw, 2rem)) 0 clamp(2rem, 4vw, 3rem); color: var(--muted); font-size: 1.05rem; }
