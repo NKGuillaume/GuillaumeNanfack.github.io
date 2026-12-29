@@ -136,6 +136,10 @@ h3 { font-size: 1.5rem; letter-spacing: -0.01em; }
 .go:hover { text-decoration: underline; }
 .go .i { transition: transform 0.25s var(--ease); }
 @media (hover: hover) and (pointer: fine) { .go:hover .i { transform: translate(2px, -2px); } }
+/* a real screen of each project; the link repeats "Play it", so it is hidden from keyboards and screen readers */
+.shot { display: block; margin-top: 0.9rem; max-width: 23rem; border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; }
+.shot img { display: block; width: 100%; height: auto; transition: opacity 0.2s ease; }
+.shot:hover img { opacity: 0.88; }
 .body { max-width: 62ch; }
 .body > p { font-size: 1.1rem; }
 .body ul, .timeline ul { margin-top: 1rem; display: grid; gap: 0.6rem; }
@@ -165,7 +169,7 @@ h3 { font-size: 1.5rem; letter-spacing: -0.01em; }
 .contact { padding-bottom: clamp(4rem, 9vw, 7rem); }
 .contact p { color: var(--muted); max-width: 44ch; }
 .email {
-  display: inline-block; margin-top: 1.25rem;
+  display: inline-block; margin-top: 0.6rem; padding: 0.65rem 0; /* padding makes it a 44px tap target */
   font: 600 clamp(1.35rem, 4.2vw, 2.75rem)/1.15 var(--display); letter-spacing: -0.02em;
   overflow-wrap: anywhere; text-decoration-color: var(--accent); text-decoration-thickness: 2px;
 }
@@ -181,6 +185,11 @@ h3 { font-size: 1.5rem; letter-spacing: -0.01em; }
 @media (max-width: 760px) {
   .project, .timeline > li, .skills > div, .about { grid-template-columns: minmax(0, 1fr); }
   .top ul { gap: 0.9rem; font-size: 0.9rem; }
+  /* phones: a small picture beside the title, so the page stays about as long */
+  .project > header:has(.shot) { display: grid; grid-template-columns: minmax(0, 1fr) clamp(6.5rem, 34vw, 11rem); column-gap: 1.25rem; align-items: start; }
+  .project > header > * { grid-column: 1; }
+  .project > header > .shot { grid-column: 2; grid-row: 1 / span 3; margin-top: 0.3rem; border-radius: 8px; }
+  .go { justify-self: start; }
   .tiles span { width: 2.75rem; height: 3.25rem; font-size: 1.6rem; }
 }
 @media (max-width: 480px) {
