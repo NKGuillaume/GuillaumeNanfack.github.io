@@ -64,8 +64,9 @@ ul, ol { padding: 0; list-style: none; }
 .mark { display: inline-block; padding: 0.8rem 0; font: 700 1.05rem var(--display); letter-spacing: 0.04em; text-decoration: none; }
 .top ul { display: flex; gap: clamp(0.9rem, 3vw, 2rem); font-size: 0.95rem; }
 /* 44px tap targets; header padding shrinks so its height stays the same */
-.top nav a { display: inline-block; text-decoration: none; color: var(--muted); padding: 0.7rem 0; }
+.top nav a { display: inline-block; text-decoration: none; color: var(--muted); padding: 0.75rem 0; }
 .top nav a:hover { color: var(--ink); }
+.top nav a[aria-current] { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 0.4em; }
 
 main > section { padding: clamp(4rem, 10vw, 8rem) var(--gutter) 0; max-width: 76rem; margin: 0 auto; }
 h2 { font-size: clamp(2.2rem, 5vw, 3.5rem); letter-spacing: -0.02em; margin-bottom: clamp(2rem, 4vw, 3rem); }
@@ -182,7 +183,7 @@ h3 { font-size: 1.5rem; letter-spacing: -0.01em; }
   .actions li:first-child { flex-basis: 100%; } /* resume on its own row, the three links together below it */
 }
 @media (max-width: 420px) {
-  .top ul { gap: 0.6rem; font-size: 0.8rem; }
+  .top ul { gap: clamp(0.6rem, 3vw, 0.8rem); font-size: clamp(0.8rem, 3.6vw, 0.9rem); }
 }
 @media (prefers-reduced-motion: reduce) {
   .tiles span.flip { animation: none; }

@@ -49,6 +49,19 @@ document.querySelectorAll('.embed').forEach((box) => {
   });
 });
 
+// Mark the section being read in the header. The last one counts as soon as the page can't scroll further.
+const links = [...document.querySelectorAll('.top nav a')];
+const sections = links.map((a) => document.querySelector(a.hash));
+let queued = false;
+const mark = () => {
+  queued = false;
+  const end = scrollY > 0 && innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+  const at = end ? sections.length - 1 : sections.findLastIndex((s) => s.getBoundingClientRect().top <= innerHeight * 0.4);
+  links.forEach((a, k) => (k === at ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));
+};
+addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(mark); } }, { passive: true });
+mark();
+
 // Live "games played" total from the games' shared Supabase project. games_played() returns counts only.
 // The publishable key is public by design (it ships in every game). On any failure the line stays hidden.
 fetch('https://htisshxirykpxfuybgbk.supabase.co/rest/v1/rpc/games_played', {
