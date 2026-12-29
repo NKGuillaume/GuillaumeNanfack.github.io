@@ -1,3 +1,8 @@
+/* Fonts live in this repo, so text never waits on another site. Newsreader is trimmed to the
+   weights (600 to 700) and optical sizes (16 to 72) used here. Licenses are beside the files. */
+@font-face { font-family: "Newsreader"; src: url(fonts/newsreader.woff2) format("woff2"); font-weight: 600 700; font-display: swap; }
+@font-face { font-family: "Public Sans"; src: url(fonts/public-sans.woff2) format("woff2"); font-weight: 400 600; font-display: swap; }
+
 :root {
   --paper: #f5f0e6;
   --paper-2: #ece5d6;
