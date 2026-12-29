@@ -165,7 +165,7 @@ h3 { font-size: 1.5rem; letter-spacing: -0.01em; }
 .contact { padding-bottom: clamp(4rem, 9vw, 7rem); }
 .contact p { color: var(--muted); max-width: 44ch; }
 .email {
-  display: inline-block; margin-top: 1.25rem;
+  display: inline-block; margin-top: 0.6rem; padding: 0.65rem 0; /* padding makes it a 44px tap target */
   font: 600 clamp(1.35rem, 4.2vw, 2.75rem)/1.15 var(--display); letter-spacing: -0.02em;
   overflow-wrap: anywhere; text-decoration-color: var(--accent); text-decoration-thickness: 2px;
 }
